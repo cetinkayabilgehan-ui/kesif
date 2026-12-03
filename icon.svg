@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a8a9e"/>
+      <stop offset="1" stop-color="#11475a"/>
+    </linearGradient>
+    <linearGradient id="hl" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd166"/>
+      <stop offset="1" stop-color="#f4a024"/>
+    </linearGradient>
+    <clipPath id="lens"><circle cx="72" cy="58" r="27"/></clipPath>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="24" fill="url(#bg)"/>
+  <!-- kadastro parselleri -->
+  <g fill="#ffffff" fill-opacity="0.13" stroke="#e8f6f8" stroke-opacity="0.75" stroke-width="2.2" stroke-linejoin="round">
+    <polygon points="16,22 50,16 56,46 20,52"/>
+    <polygon points="50,16 92,12 98,34 56,46"/>
+    <polygon points="92,12 114,14 114,40 98,34"/>
+    <polygon points="20,52 56,46 60,84 16,88"/>
+    <polygon points="98,34 114,40 114,72 100,76"/>
+    <polygon points="16,88 60,84 62,114 18,114"/>
+    <polygon points="60,84 100,76 110,112 62,114"/>
+  </g>
+  <!-- bulunan parsel -->
+  <polygon points="56,46 98,34 100,76 60,84" fill="url(#hl)" stroke="#ffffff" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- büyüteç -->
+  <g clip-path="url(#lens)">
+    <circle cx="72" cy="58" r="27" fill="#ffffff" fill-opacity="0.35"/>
+    <circle cx="72" cy="50" r="7.5" fill="#11475a"/>
+    <path d="M58,74 C58,63 64,60 72,60 C80,60 86,63 86,74 Z" fill="#11475a"/>
+  </g>
+  <circle cx="72" cy="58" r="27" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <line x1="92" y1="78" x2="110" y2="96" stroke="#ffffff" stroke-width="11" stroke-linecap="round"/>
+  <line x1="92" y1="78" x2="110" y2="96" stroke="#e85d3c" stroke-width="6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,43 @@
+[general]
+name=Keşif
+qgisMinimumVersion=3.34
+qgisMaximumVersion=4.99
+supportsQt6=True
+description=Search any vector layer by any attribute — with extra support for cadastral parcels, owners and crop declarations — and jump straight to the result on the map.
+about=Keşif is a fast search panel for QGIS, designed for cadastral and land-management work but useful with any vector layer. Type a name, an ID, a block/parcel number such as 110/2, a locality or any other attribute value, pick the right feature from a sortable result list, and the map zooms to it, highlights it and selects it.
+
+    Key features
+    • Searches every attribute of the chosen layer, with case- and accent-insensitive matching.
+    • The result list adapts to the layer: parcel layers get a parcel summary (owner, district, locality, block, parcel, declaration); any other layer shows its own attributes.
+    • Block/parcel queries work whether block and parcel are stored in separate columns or in a single combined column.
+    • Owner data can live in the parcel layer itself or in a separate owner table (one parcel, many owners, with shares), linked by a key field or an existing QGIS relation.
+    • Optional crop/land-use declaration layer: declarations are shown in the result list and detail panel and can be searched.
+    • Background in-memory index: near-instant results on hundreds of thousands of records, without freezing QGIS.
+    • Detail panel with all attributes, related owners and declarations, computed area or length and centroid.
+    • Export results to Excel (.xlsx) or to Google Earth (.kmz) with feature outlines.
+    • Locator integration: type "pk" followed by your query in the QGIS search bar.
+    • Automatic field detection with a settings dialog for manual mapping; settings are stored in the project.
+    • Works with any vector source QGIS can read (GeoPackage, Shapefile, PostGIS and more); no database setup required.
+
+    The user interface is currently in Turkish.
+version=1.5.1
+author=Bilgehan Çetinkaya
+email=cetinkayabilgehan@gmail.com
+homepage=https://github.com/cetinkayabilgehan-ui/kesif
+tracker=https://github.com/cetinkayabilgehan-ui/kesif/issues
+repository=https://github.com/cetinkayabilgehan-ui/kesif
+changelog=
+    1.5.1 - Plugin ID changed to "kesif"; field mappings saved by earlier versions are still read.
+    1.5.0 - Renamed to Keşif. Result columns follow the selected layer; line and point layers supported in highlight and KMZ export; readable date values; more compact panel.
+    1.4.0 - Export to Excel (.xlsx) and Google Earth (.kmz); copy parcel details from the detail panel's context menu.
+    1.3.0 - Optional crop/land-use declaration layer, shown in results and searchable; tabbed settings dialog.
+    1.2.0 - Background in-memory search index, search across all attributes, combined block/parcel column support, improved owner-table key detection.
+    1.1.0 - Separate owner table support with automatic detection of QGIS relations; owner list in the detail panel; new icon.
+    1.0.0 - First release.
+category=Vector
+icon=icon.png
+experimental=False
+deprecated=False
+hasProcessingProvider=no
+server=False
+tags=cadastre,parcel,search,land registry,owner,find,zoom,locator,excel,kmz,google earth,irrigation,agriculture
